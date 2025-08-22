@@ -35,7 +35,6 @@ int main()
      {
         cout<<final[i];
         cout<<".   ";
-        
      }  
 
 

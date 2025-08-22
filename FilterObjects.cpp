@@ -1,17 +1,6 @@
 #include<iostream>
 
-using namespace std;struct {string name;
-    int age;
-    } person[5];
-    for(int i=0;i<5;i++)
-    {
-        cout<<"enter the data for person "<<i+1;
-        cout<<endl<<"name of stufent";
-        cin>>person[i].name;
-        cout<<"age of student";
-        cin>>person[i].age;
-    }
-    cout<<person[2].name;
+using namespace std;
 
 int main()
 {
@@ -21,37 +10,32 @@ int main()
 
     struct {string name;
     int age;
-    } person[size];
+    int marks;
+    } student[size];
     for(int i=0;i<size;i++)
     {
-        cout<<"enter the data for person "<<i+1;
-        cout<<endl<<"name of stufent";
-        cin>>person[i].name;
-        cout<<"age of student";
-        cin>>person[i].age;
+        cout<<"enter the data for student "<<i+1;
+        cout<<endl<<"name of student";
+        cin>>student[i].name;
+        cout<<"age of student ";
+        cin>>student[i].age;
+        cout<<"marks of student ";
+        cin>>student[i].marks; 
     }
-    cout<<person[2].name;
-    struct {string name;
-    int age;
-    } person[5];
-    for(int i=0;i<5;i++)
+     cout<<endl<<"Data of student which have greater then 50 marks is ";
+
+    for(int i=0;i<size;i++)
     {
-        cout<<"enter the data for person "<<i+1;
-        cout<<endl<<"name of stufent";
-        cin>>person[i].name;
-        cout<<"age of student";
-        cin>>person[i].age;
+        if(student[i].marks>=50)
+        {
+              cout<<endl<<"Student "<<i+1;
+              cout<<endl<<"Name is "<<student[i].name;
+              cout<<endl<<"Marks is "<<student[i].marks;
+              cout<<endl<<"age is "<<student[i].age;
+        }
     }
-    cout<<person[2].name;struct {string name;
-    int age;
-    } person[5];
-    for(int i=0;i<5;i++)
-    {
-        cout<<"enter the data for person "<<i+1;
-        cout<<endl<<"name of stufent";
-        cin>>person[i].name;
-        cout<<"age of student";
-        cin>>person[i].age;
-    }
-    cout<<person[2].name;
+  
+
 }
+    
+    
